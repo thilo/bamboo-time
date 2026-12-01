@@ -55,17 +55,9 @@ Your employee id is detected automatically. Requires Time Tracking with clock
 in/out enabled for your account. Turn on **Launch at Login** from the copy in
 Applications.
 
-## Menu bar states
+## Refresh
 
-| Icon            | Meaning                                    |
-| --------------- | ------------------------------------------ |
-| ⚙               | Not configured                             |
-| ◌               | Loading                                    |
-| green ● 4h 12m  | Clocked in, total today                    |
-| ○ 3h 05m        | Not clocked in, total today                |
-| ⚠               | Error and no data (details in the menu)    |
-
-Refreshes every 60 s while clocked in, every 5 min otherwise, and on menu open.
+BambooTime refreshes every 60 s while clocked in, every 5 min otherwise, and on menu open.
 On 401/403 or a revoked sign-in auto-refresh pauses (BambooHR locks keys after
 repeated failures) until opening the menu or signing in again succeeds.
 
